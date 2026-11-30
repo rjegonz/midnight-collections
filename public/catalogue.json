@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "collections": [
+    {
+      "id": "nature",
+      "name": "Nature",
+      "target": 60
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "target": 40
+    },
+    {
+      "id": "mountains",
+      "name": "Mountains",
+      "target": 40
+    },
+    {
+      "id": "water",
+      "name": "Ocean & Water",
+      "target": 40
+    },
+    {
+      "id": "forests",
+      "name": "Forests",
+      "target": 40
+    },
+    {
+      "id": "urban",
+      "name": "Urban & Architecture",
+      "target": 40
+    },
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "target": 40
+    },
+    {
+      "id": "minimal",
+      "name": "Minimalism",
+      "target": 40
+    },
+    {
+      "id": "space",
+      "name": "Space & Astronomy",
+      "target": 30
+    },
+    {
+      "id": "serenity",
+      "name": "Serenity",
+      "target": 40
+    },
+    {
+      "id": "seasons",
+      "name": "Seasons",
+      "target": 30
+    }
+  ],
+  "wallpapers": [
+    {
+      "id": "nature-demo",
+      "collection": "nature",
+      "title": "Nature — test illustration",
+      "image": "wallpapers/nature-demo.webp",
+      "thumbnail": "thumbnails/nature-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "midnight-demo",
+      "collection": "midnight",
+      "title": "Midnight — test illustration",
+      "image": "wallpapers/midnight-demo.webp",
+      "thumbnail": "thumbnails/midnight-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "mountains-demo",
+      "collection": "mountains",
+      "title": "Mountains — test illustration",
+      "image": "wallpapers/mountains-demo.webp",
+      "thumbnail": "thumbnails/mountains-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "water-demo",
+      "collection": "water",
+      "title": "Ocean & Water — test illustration",
+      "image": "wallpapers/water-demo.webp",
+      "thumbnail": "thumbnails/water-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "forests-demo",
+      "collection": "forests",
+      "title": "Forests — test illustration",
+      "image": "wallpapers/forests-demo.webp",
+      "thumbnail": "thumbnails/forests-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "urban-demo",
+      "collection": "urban",
+      "title": "Urban & Architecture — test illustration",
+      "image": "wallpapers/urban-demo.webp",
+      "thumbnail": "thumbnails/urban-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "abstract-demo",
+      "collection": "abstract",
+      "title": "Abstract — test illustration",
+      "image": "wallpapers/abstract-demo.webp",
+      "thumbnail": "thumbnails/abstract-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "minimal-demo",
+      "collection": "minimal",
+      "title": "Minimalism — test illustration",
+      "image": "wallpapers/minimal-demo.webp",
+      "thumbnail": "thumbnails/minimal-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "space-demo",
+      "collection": "space",
+      "title": "Space & Astronomy — test illustration",
+      "image": "wallpapers/space-demo.webp",
+      "thumbnail": "thumbnails/space-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "serenity-demo",
+      "collection": "serenity",
+      "title": "Serenity — test illustration",
+      "image": "wallpapers/serenity-demo.webp",
+      "thumbnail": "thumbnails/serenity-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "seasons-demo",
+      "collection": "seasons",
+      "title": "Seasons — test illustration",
+      "image": "wallpapers/seasons-demo.webp",
+      "thumbnail": "thumbnails/seasons-demo.webp",
+      "kind": "illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "revision": "2026-11-30-demo.1",
+  "development": true
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "wallpapers": [
+    {
+      "id": "nature-demo",
+      "title": "Nature — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "midnight-demo",
+      "title": "Midnight — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "mountains-demo",
+      "title": "Mountains — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "water-demo",
+      "title": "Ocean & Water — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "forests-demo",
+      "title": "Forests — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "urban-demo",
+      "title": "Urban & Architecture — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "abstract-demo",
+      "title": "Abstract — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "minimal-demo",
+      "title": "Minimalism — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "space-demo",
+      "title": "Space & Astronomy — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "serenity-demo",
+      "title": "Serenity — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    },
+    {
+      "id": "seasons-demo",
+      "title": "Seasons — test illustration",
+      "creator": "Midnight Canvas development",
+      "rights": "Original procedural test artwork"
+    }
+  ]
+}
