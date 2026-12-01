@@ -263,8 +263,27 @@
       "thumbnail": "thumbnails/alpine-serenity.webp",
       "image": "wallpapers/alpine-serenity.webp",
       "image4k": "wallpapers-4k/alpine-serenity.webp"
+    },
+    {
+      "id": "crimson-peaks",
+      "title": "Crimson Peaks",
+      "creator": "Chensiyuan",
+      "rights": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_moraine_lake_pano_2019.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalWidth": 14949,
+      "originalHeight": 7983,
+      "modifications": "Centered 16:9 crop, resized, WebP encoded; embedded ICC converted to sRGB when present.",
+      "sha256": "a14fe59478905319ba299ef409fac3478d27b2650f8de04308669bbcd93e9eaf",
+      "collection": "mountains",
+      "kind": "photograph",
+      "width": 1920,
+      "height": 1080,
+      "thumbnail": "thumbnails/crimson-peaks.webp",
+      "image": "wallpapers/crimson-peaks.webp",
+      "image4k": "wallpapers-4k/crimson-peaks.webp"
     }
   ],
-  "revision": "first-light-3",
+  "revision": "crimson-peaks-4",
   "development": true
 }
