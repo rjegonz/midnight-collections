@@ -189,8 +189,44 @@
       "rights": "Original procedural test artwork",
       "width": 1920,
       "height": 1080
+    },
+    {
+      "id": "cosmic-dawn",
+      "title": "Cosmic Dawn — Carina Nebula",
+      "creator": "NASA, ESA, CSA, STScI, Webb ERO Production Team",
+      "rights": "Public — STScI content use policy; credit required.",
+      "source": "https://webbtelescope.org/contents/news-releases/2022/news-2022-031",
+      "licenseUrl": "https://www.stsci.edu/copyright",
+      "modifications": "Centered 16:9 crop, resized, converted to sRGB when embedded profile available, WebP encoded.",
+      "originalWidth": 14575,
+      "originalHeight": 8441,
+      "collection": "space",
+      "image": "wallpapers/cosmic-dawn.webp",
+      "thumbnail": "thumbnails/cosmic-dawn.webp",
+      "image4k": "wallpapers-4k/cosmic-dawn.webp",
+      "kind": "astronomy",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "stellar-nursery",
+      "title": "Stellar Nursery — Tarantula Nebula",
+      "creator": "NASA, ESA, CSA, and STScI",
+      "rights": "Public — STScI content use policy; credit required.",
+      "source": "https://webbtelescope.org/contents/news-releases/2022/news-2022-041",
+      "licenseUrl": "https://www.stsci.edu/copyright",
+      "modifications": "Centered 16:9 crop, resized, converted to sRGB when embedded profile available, WebP encoded.",
+      "originalWidth": 14557,
+      "originalHeight": 8418,
+      "collection": "space",
+      "image": "wallpapers/stellar-nursery.webp",
+      "thumbnail": "thumbnails/stellar-nursery.webp",
+      "image4k": "wallpapers-4k/stellar-nursery.webp",
+      "kind": "astronomy",
+      "width": 1920,
+      "height": 1080
     }
   ],
-  "revision": "2026-11-30-demo.1",
+  "revision": "2026-11-30-first-light-pilot.1",
   "development": true
 }
