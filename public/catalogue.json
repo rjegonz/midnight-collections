@@ -244,8 +244,27 @@
       "thumbnail": "thumbnails/emerald-valley.webp",
       "image": "wallpapers/emerald-valley.webp",
       "image4k": "wallpapers-4k/emerald-valley.webp"
+    },
+    {
+      "id": "alpine-serenity",
+      "title": "Alpine Serenity",
+      "creator": "chensiyuan",
+      "rights": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_lauterbrunnen_valley_2012b.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalWidth": 7360,
+      "originalHeight": 4912,
+      "modifications": "Centered 16:9 crop, resized, WebP encoded; embedded ICC converted to sRGB when present.",
+      "sha256": "0388dae250ebd08f3244cc43cd6bbe6ef5266b52de26fe7b7fbefeb344ff4f02",
+      "collection": "serenity",
+      "kind": "photograph",
+      "width": 1920,
+      "height": 1080,
+      "thumbnail": "thumbnails/alpine-serenity.webp",
+      "image": "wallpapers/alpine-serenity.webp",
+      "image4k": "wallpapers-4k/alpine-serenity.webp"
     }
   ],
-  "revision": "first-light-2",
+  "revision": "first-light-3",
   "development": true
 }
