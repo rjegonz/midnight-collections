@@ -88,6 +88,18 @@
       "modifications": "Centered 16:9 crop, resized, converted to sRGB when embedded profile available, WebP encoded.",
       "originalWidth": 14557,
       "originalHeight": 8418
+    },
+    {
+      "id": "emerald-valley",
+      "title": "Emerald Valley",
+      "creator": "Chensiyuan",
+      "rights": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_dolomites_santa_magdalena_2024_val_di_funes.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalWidth": 9504,
+      "originalHeight": 6336,
+      "modifications": "Centered 16:9 crop, resized, WebP encoded; embedded ICC converted to sRGB when present.",
+      "sha256": "d34589cc52b7b1559147de5b267ea9c3365a2017ab3f14d231c500996adbb374"
     }
   ]
 }

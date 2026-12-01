@@ -225,8 +225,27 @@
       "kind": "astronomy",
       "width": 1920,
       "height": 1080
+    },
+    {
+      "id": "emerald-valley",
+      "title": "Emerald Valley",
+      "creator": "Chensiyuan",
+      "rights": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_dolomites_santa_magdalena_2024_val_di_funes.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalWidth": 9504,
+      "originalHeight": 6336,
+      "modifications": "Centered 16:9 crop, resized, WebP encoded; embedded ICC converted to sRGB when present.",
+      "sha256": "d34589cc52b7b1559147de5b267ea9c3365a2017ab3f14d231c500996adbb374",
+      "collection": "nature",
+      "kind": "photograph",
+      "width": 1920,
+      "height": 1080,
+      "thumbnail": "thumbnails/emerald-valley.webp",
+      "image": "wallpapers/emerald-valley.webp",
+      "image4k": "wallpapers-4k/emerald-valley.webp"
     }
   ],
-  "revision": "2026-11-30-first-light-pilot.1",
+  "revision": "first-light-2",
   "development": true
 }
